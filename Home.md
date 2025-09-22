@@ -9,3 +9,6 @@
 <br>
 
 # 3. 동작 화면
+[동작 화면](https://github.com/beyond-sw-camp/be17-4th-OrderLabs-GrowOrders/wiki/3.-%EB%8F%99%EC%9E%91-%ED%99%94%EB%A9%B4)
+
+<br>
