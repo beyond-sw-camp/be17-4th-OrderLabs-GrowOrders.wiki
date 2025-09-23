@@ -17,3 +17,8 @@
 [배포 방식 설정](https://github.com/beyond-sw-camp/be17-4th-OrderLabs-GrowOrders/wiki/CI-%EC%84%A4%EC%A0%95)
 
 <br>
+
+# 5. 모니터링 서비스(Prometheus/Grafana)
+[모니터링 서비스](https://github.com/beyond-sw-camp/be17-4th-OrderLabs-GrowOrders/wiki/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%84%9C%EB%B9%84%EC%8A%A4-(Prometheus-Grafana))
+
+<br>
