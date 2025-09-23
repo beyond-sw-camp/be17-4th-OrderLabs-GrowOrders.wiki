@@ -4,7 +4,7 @@
 <br>
 
 # 2. CD 설정
-[CD 설정](https://github.com/beyond-sw-camp/be17-4th-OrderLabs-GrowOrders/wiki/CD-%EC%84%A4%EC%A0%95)
+[CD 설정](https://github.com/beyond-sw-camp/be17-4th-OrderLabs-GrowOrders/wiki/2.-CI-%EC%84%A4%EC%A0%95)
 
 <br>
 
